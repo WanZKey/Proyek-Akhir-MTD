@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <!-- Meta dan link CSS -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kelompok 5</title>
+    <link rel="stylesheet" href="assets/styles/style.css">
+
+    <!-- Font Merriweather untuk heading -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header: Navbar dan logo -->
+    <header class="header">
+        <div class="nav-container">
+            <!-- Logo text -->
+            <a href="index.html" class="logo">
+                <span style="color: #ffd700; font-size: 24px;">Kelompok 5</span>
+            </a>
+            <!-- Tombol hamburger menu (mobile) -->
+            <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false">
+                <span class="bars" aria-hidden="true">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </span>
+                <span class="menu-label">Menu</span>
+            </button>
+
+            <!-- Navigasi utama -->
+            <nav>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link active" data-page="home">
+                            <i class="fa-solid fa-house nav-icon"></i>
+                            <span>Beranda</span>
+                            <span class="arrow-icon">▼</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="assets/pages/notasi-faktorial.html" class="nav-link" data-page="notasi-faktorial">
+                            <span>Notasi Faktorial</span>
+                            <span class="arrow-icon">▼</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="assets/pages/koefisien-binomial.html" class="nav-link" data-page="koefisien-binomial">
+                            <span>Koefisien Binomial</span>
+                            <span class="arrow-icon">▼</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="assets/pages/kalkulator.html" class="nav-link" data-page="kalkulator">
+                            <i class="fa-solid fa-calculator nav-icon"></i>
+                            <span>Kalkulator</span>
+                            <span class="arrow-icon">▼</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+        <div id="menu-overlay"></div>
+    </header>
+
+    <main class="main-content">
+        <div id="home" class="page active">
+            <section class="hero">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <h1>Materi Kelompok 5</h1>
+                    <p>Kombinatorial</p>
+                    <a href="#topics" class="cta-button">Mulai Belajar</a>
+                </div>
+            </section>
+
+            <section id="topics" class="exhibitions">
+                <h2 class="section-title merriweather-title">Materi Pembelajaran</h2>
+                <div class="exhibitions-grid exhibitions-grid-3">
+                    <!-- Notasi Faktorial -->
+                    <div class="exhibition-card hover-yellow">
+                        <a href="assets/pages/notasi-faktorial.html">
+                            <div class="card-image">
+                                <video autoplay muted loop style="width: 100%; height: 100%; object-fit: cover;">
+                                    <source src="assets/videos/faktorial-permutasi.mp4" type="video/mp4">
+                                    <h3 style="text-align: center; padding: 100px 20px; color: #ffd700;">Notasi Faktorial</h3>
+                                </video>
+                            </div>
+                            <div class="card-content">
+                                <h3>Notasi Faktorial</h3>
+                                <p>Pelajari konsep dasar notasi faktorial dalam matematika diskrit.</p>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- Kombinasi -->
+                    <div class="exhibition-card hover-yellow">
+                        <a href="assets/pages/notasi-faktorial.html">
+                            <div class="card-image">
+                                <video autoplay muted loop style="width: 100%; height: 100%; object-fit: cover;">
+                                    <source src="assets/videos/kombinasi.mp4" type="video/mp4">
+                                    <h3 style="text-align: center; padding: 100px 20px; color: #ffd700;">Kombinasi</h3>
+                                </video>
+                            </div>
+                            <div class="card-content">
+                                <h3>Kombinasi</h3>
+                                <p>Pelajari konsep dasar kombinasi dalam matematika diskrit.</p>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- Koefisien Binomial -->
+                    <div class="exhibition-card hover-green">
+                        <a href="assets/pages/koefisien-binomial.html">
+                            <div class="card-image">
+                                <video autoplay muted loop style="width: 100%; height: 100%; object-fit: cover;">
+                                    <source src="assets/videos/Koefesien-Binomial.mp4" type="video/mp4">
+                                    <h3 style="text-align: center; padding: 100px 20px; color: #ffd700;">Koefisien Binomial</h3>
+                                </video>
+                            </div>
+                            <div class="card-content">
+                                <h3>Koefisien Binomial</h3>
+                                <p>Memahami konsep dan aplikasi koefisien binomial dalam ekspansi aljabar.</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-section" style="text-align: center; width: 100%;">
+          <p style="font-weight: 800;">Tugas MTD Proyek Akhir Kelompok 5</p>
+        </div>
+      </div>
+    </footer>
+
+        <script src="../scripts/main.js"></script>
+
+</body>
+</html>
